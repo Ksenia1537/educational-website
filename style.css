@@ -1,0 +1,174 @@
+/* --- 1. БАЗОВЫЕ СТИЛИ --- */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    /* Сделали фон более насыщенным лавандовым, чтобы карточки выделялись */
+    background-color: #E8E0FF !important; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1E293B;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', 'Arial Black', sans-serif;
+    color: #6D28D9;
+    margin-top: 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- 2. ШАПКА САЙТА --- */
+header {
+    background-color: #6D28D9;
+    padding: 15px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 60px;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #10B981;
+}
+
+/* --- 3. ОСНОВНОЙ КОНТЕНТ --- */
+main {
+    width: 100%;
+    max-width: 1400px; /* Оставили широким */
+    margin: 0 auto;
+    padding: 60px 40px;
+    min-height: 80vh;
+}
+
+/* --- 4. КАРТОЧКИ --- */
+.modules-container {
+    display: flex;
+    justify-content: center; /* ЦЕНТРИРУЕМ КАРТОЧКИ ПО СЕРЕДИНЕ ЭКРАНА */
+    gap: 30px; /* Расстояние между карточками */
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.module-card {
+    background-color: #ffffff;
+    width: 320px; /* Ширина карточки */
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-decoration: none;
+    color: #1E293B;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left; /* ТЕКСТ ВНУТРИ КАРТОЧЕК ПО ЛЕВОМУ КРАЮ */
+}
+
+.module-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(109, 40, 217, 0.15);
+}
+
+.module-card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #6D28D9;
+    /* Убрали white-space: nowrap, теперь текст может переноситься и не обрезается */
+}
+
+.module-card p {
+    font-size: 15px;
+    color: #64748B;
+    margin-bottom: 0;
+}
+
+/* Картинки внутри карточек */
+.card-img {
+    width: 70px;
+    height: auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: block; /* Картинка как блок */
+}
+
+/* --- 5. КНОПКИ --- */
+.btn {
+    display: inline-block;
+    background-color: #10B981;
+    color: #ffffff !important;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #059669;
+}
+
+/* --- 6. ФОРМЫ --- */
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+}
+
+form input[type="text"], form input[type="email"], form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 2px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+form button {
+    background-color: #10B981;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- 7. ПОДВАЛ --- */
+footer {
+    background-color: #1E293B;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}

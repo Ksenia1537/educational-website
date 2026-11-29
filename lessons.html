@@ -7,6 +7,7 @@
     <meta name="description" content="Теоретические уроки по финансовой грамотности на образовательном ресурсе 'Бюджет в ячейке'.">
     <title>Уроки - Бюджет в ячейке</title>
     <link rel="icon" href="Images/logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -25,35 +26,33 @@
 
     <main>
         <section>
-            <h1>Модуль 1. Финансовая теория</h1>
-            <p>Здесь вы найдете основные понятия о бюджете, доходах и расходах.</p>
+            <!-- Центрируем только заголовок -->
+            <h1 class="text-center">Уроки: Финансы в формулах</h1>
             
-            <article>
-                <h2>Урок 1. Что такое бюджет?</h2>
-                <p>Бюджет — это финансовый план, который обобщает доходы и расходы за определённый период (например, за месяц).</p>
-                <!-- Здесь мы используем тег figure и figcaption -->
-                <figure>
-                    <!-- Пока картинки нет, но тег есть -->
-                    <img src="Images/lesson1.png" alt="Иллюстрация к уроку 1">
-                    <figcaption>Рис. 1. Основы бюджета</figcaption>
-                </figure>
-            </article>
+            <div class="modules-container">
+                <article class="module-card">
+                    <h2>Урок 1. Бюджет</h2>
+                    <img src="Images/house.png" alt="Домик" class="card-img">
+                    <p>Узнайте, что такое бюджет и как его планировать.</p>
+                </article>
 
-            <article>
-                <h2>Урок 2. Доходы и расходы</h2>
-                <p>Разберем, откуда берутся деньги и на что они тратятся.</p>
-                <!-- Здесь используем таблицу -->
-                <table style="border-collapse: collapse;">
-                    <tr>
-                        <th style="border: 1px solid black; padding: 1px;">Доходы</th>
-                        <th style="border: 1px solid black; padding: 1px;">Расходы</th>
-                    </tr>
-                    <tr>
-                        <td style="border: 1px solid black; padding: 1px;">Карманные деньги</td>
-                        <td style="border: 1px solid black; padding: 1px;">Обед в школе</td>
-                    </tr>
-                </table>
-            </article>
+                <article class="module-card">
+                    <h2>Урок 2. Доходы и расходы</h2>
+                    <img src="Images/coin.png" alt="Монетка" class="card-img">
+                    <p>Разберем, откуда берутся деньги и на что они тратятся.</p>
+                </article>
+
+                <article class="module-card">
+                    <h2>Урок 3. Накопления</h2>
+                    <img src="Images/pig.png" alt="Копилка" class="card-img">
+                    <p>Научитесь откладывать деньги на мечту.</p>
+                </article>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-top: 40px;">
+                <a href="index.html" class="btn">Вернуться на главную</a>
+                <a href="simulator.html" class="btn">Далее →</a>
+            </div>
         </section>
     </main>
 
